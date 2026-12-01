@@ -9,8 +9,8 @@ dependencies:
     specifier: 4.17.20
     version: 4.17.20
   minimist:
-    specifier: ^1.2.5
-    version: 1.2.5
+    specifier: ^1.2.8
+    version: 1.2.8
   mkdirp:
     specifier: 0.5.1
     version: 0.5.1
@@ -25,8 +25,8 @@ packages:
     resolution: {integrity: sha512-miQKw5Hv4NS1Psg2517mV4e4dYNaO3++hjAvLOAzKqZ61rH8NS1SK+vbfBWZ5PY/Me/bEWhUwqMghEW5Fb9T7Q==}
     dev: false
 
-  /minimist@1.2.5:
-    resolution: {integrity: sha512-FM9nNUYrRBAELZQT3xeZQ7fmMOBg6nWNmJKTcgsJeaLstP/UODVpGsr5OhXhhXg6f+qtJ8uiZ+PUxkDWcgIXLw==}
+  /minimist@1.2.8:
+    resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
     dev: false
 
   /mkdirp@0.5.1:
