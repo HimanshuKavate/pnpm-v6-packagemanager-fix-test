@@ -1,0 +1,14 @@
+{
+  "name": "pnpm-v6-packagemanager-fix-test",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@8.15.9",  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "lodash": "4.17.20",
+    "minimist": "^1.2.5",
+    "mkdirp": "0.5.1"
+  }
+}
